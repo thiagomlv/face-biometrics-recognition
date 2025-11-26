@@ -1,0 +1,6 @@
+[submodule "external/dlib"]
+	path = external/dlib
+	url = https://github.com/davisking/dlib.git
+[submodule "external/libjxl"]
+	path = external/libjxl
+	url = https://github.com/libjxl/libjxl.git
